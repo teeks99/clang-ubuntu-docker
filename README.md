@@ -16,6 +16,8 @@ image is built on the Ubuntu release that LLVM publishes that version for.
 | 23 | `resolute` (26.04) | current workflow (also tagged `latest`) |
 | 24 | `resolute` (26.04) | pre-release workflow (LLVM development snapshot) |
 
+As of 2026-11-08.
+
 Older versions (Clang < 15) are no longer built; their Ubuntu bases are out of support.
 The `Built by` column rotates as new versions appear — see [Adding a version](#adding-a-version).
 
